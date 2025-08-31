@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Mood Picker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="confetti"></canvas>
+<canvas id="mouseParticles"></canvas>
+<canvas id="buttonBurst"></canvas>
+
+<div class="container">
+  <h1>Pick Your Mood</h1>
+  <div class="buttons">
+    <button data-mood="happy">😊 Happy</button>
+    <button data-mood="calm">😌 Calm</button>
+    <button data-mood="energetic">⚡ Energetic</button>
+    <button data-mood="sad">😢 Sad</button>
+    <button data-mood="love">❤️ Love</button>
+    <button data-mood="motivated">💪 Motivated</button>
+    <button data-mood="relaxed">🌴 Relaxed</button>
+    <button data-mood="confident">😎 Confident</button>
+    <button data-mood="surprise">😲 Surprise</button>
+    <button id="resetBtn" style="display:none; background:#444; color:#fff;">🔄 Back to Mood</button>
+  </div>
+  <p id="quote">Select a mood to see a quote!</p>
+  <img id="moodImage" src="" alt="">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
